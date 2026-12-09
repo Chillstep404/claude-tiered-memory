@@ -1,0 +1,148 @@
+:root {
+  --memory-radius-control: 8px;
+  --memory-radius-card: 14px;
+  --memory-space-unit: 4px;
+  --memory-control-height: 36px;
+  --memory-focus-width: 2px;
+  --memory-icon-size: 20px;
+}
+
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --memory-canvas: #F7F2E9;
+  --memory-surface: #FFFCF6;
+  --memory-raised: #FFFFFF;
+  --memory-text: #28231F;
+  --memory-muted: #655A51;
+  --memory-border: #DDD2C5;
+  --memory-control-border: #88776B;
+  --memory-accent: #A3432C;
+  --memory-on-accent: #FFFFFF;
+  --memory-hover: #8A3521;
+  --memory-pressed: #702A1C;
+  --memory-tint: #F8E6DA;
+  --memory-selected: #F0D6C6;
+  --memory-focus: #8E3B28;
+  --memory-danger: #9B2E32;
+  --memory-on-danger: #FFFFFF;
+  --memory-danger-hover: #82262A;
+  --memory-danger-pressed: #6B2024;
+  --memory-success: #38654D;
+  --memory-disabled-fill: #EDE4D9;
+  --memory-disabled-text: #675F57;
+  --memory-chart-1: #A3432C;
+  --memory-chart-2: #38654D;
+  --memory-chart-3: #585490;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --memory-canvas: #211C19;
+  --memory-surface: #2B2420;
+  --memory-raised: #342B26;
+  --memory-text: #F5EAE1;
+  --memory-muted: #C3B2A5;
+  --memory-border: #4D3D34;
+  --memory-control-border: #9A8172;
+  --memory-accent: #F0A183;
+  --memory-on-accent: #2C1710;
+  --memory-hover: #F8B69E;
+  --memory-pressed: #FFCCB9;
+  --memory-tint: #432C23;
+  --memory-selected: #523429;
+  --memory-focus: #F0A183;
+  --memory-danger: #FFA6A7;
+  --memory-on-danger: #351416;
+  --memory-danger-hover: #FFB9BA;
+  --memory-danger-pressed: #FFCDCE;
+  --memory-success: #9FCBB0;
+  --memory-disabled-fill: #3C3029;
+  --memory-disabled-text: #BAA89A;
+  --memory-chart-1: #F0A183;
+  --memory-chart-2: #9FCBB0;
+  --memory-chart-3: #B9B0F6;
+}
+
+[data-theme="pine"] {
+  color-scheme: dark;
+  --memory-canvas: #17231E;
+  --memory-surface: #1D2D25;
+  --memory-raised: #263A2F;
+  --memory-text: #EBF4ED;
+  --memory-muted: #AFC5B6;
+  --memory-border: #3B5245;
+  --memory-control-border: #7D9D88;
+  --memory-accent: #B0D6AF;
+  --memory-on-accent: #15261B;
+  --memory-hover: #C3E4C0;
+  --memory-pressed: #D3EDCF;
+  --memory-tint: #263F30;
+  --memory-selected: #304D39;
+  --memory-focus: #B0D6AF;
+  --memory-danger: #FFA9A2;
+  --memory-on-danger: #351815;
+  --memory-danger-hover: #FFBCB6;
+  --memory-danger-pressed: #FFD0C9;
+  --memory-success: #A7D8AA;
+  --memory-disabled-fill: #2E4035;
+  --memory-disabled-text: #B3C5B8;
+  --memory-chart-1: #B0D6AF;
+  --memory-chart-2: #F4C594;
+  --memory-chart-3: #C6BDF0;
+}
+
+[data-theme="violet-dusk"] {
+  color-scheme: dark;
+  --memory-canvas: #211D2D;
+  --memory-surface: #2A2439;
+  --memory-raised: #352E46;
+  --memory-text: #F1EDF8;
+  --memory-muted: #C4B9D7;
+  --memory-border: #48405E;
+  --memory-control-border: #9384AE;
+  --memory-accent: #C8B7F3;
+  --memory-on-accent: #261C3C;
+  --memory-hover: #D9CBFC;
+  --memory-pressed: #E7DFFF;
+  --memory-tint: #3B3054;
+  --memory-selected: #4A3A69;
+  --memory-focus: #C8B7F3;
+  --memory-danger: #FFA9BD;
+  --memory-on-danger: #371623;
+  --memory-danger-hover: #FFBBD0;
+  --memory-danger-pressed: #FFCEE0;
+  --memory-success: #A9D6C3;
+  --memory-disabled-fill: #3A314B;
+  --memory-disabled-text: #BFB2CF;
+  --memory-chart-1: #C8B7F3;
+  --memory-chart-2: #F5B3A1;
+  --memory-chart-3: #A9D6C3;
+}
+
+[data-theme="terracotta"] {
+  color-scheme: light;
+  --memory-canvas: #F9E9DF;
+  --memory-surface: #FFF4ED;
+  --memory-raised: #FFFAF6;
+  --memory-text: #342016;
+  --memory-muted: #704B3E;
+  --memory-border: #DFC0AF;
+  --memory-control-border: #9B7261;
+  --memory-accent: #993B26;
+  --memory-on-accent: #FFFFFF;
+  --memory-hover: #802F1D;
+  --memory-pressed: #6A2416;
+  --memory-tint: #F8D9CA;
+  --memory-selected: #EEC4B0;
+  --memory-focus: #8A311F;
+  --memory-danger: #962838;
+  --memory-on-danger: #FFFFFF;
+  --memory-danger-hover: #7E2030;
+  --memory-danger-pressed: #671929;
+  --memory-success: #386145;
+  --memory-disabled-fill: #EFDBCF;
+  --memory-disabled-text: #6B5146;
+  --memory-chart-1: #993B26;
+  --memory-chart-2: #386145;
+  --memory-chart-3: #5E528A;
+}

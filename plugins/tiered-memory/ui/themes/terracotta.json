@@ -1,0 +1,38 @@
+{
+  "name": "Terracotta",
+  "colorScheme": "light",
+  "colors": {
+    "canvas": "#F8E4CC",
+    "surface": "#FFF1DC",
+    "raised": "#FFF8EC",
+    "text": "#3D2415",
+    "muted": "#72482D",
+    "border": "#DEB78C",
+    "control-border": "#956745",
+    "accent": "#A43D1A",
+    "on-accent": "#FFF7EA",
+    "hover": "#8E3014",
+    "pressed": "#73250D",
+    "tint": "#FAD6AB",
+    "selected": "#F2BF8D",
+    "focus": "#983415",
+    "danger": "#962838",
+    "on-danger": "#FFFFFF",
+    "danger-hover": "#7E2030",
+    "danger-pressed": "#671929",
+    "success": "#446540",
+    "disabled-fill": "#EFDBCF",
+    "disabled-text": "#6B5146",
+    "chart-1": "#A43D1A",
+    "chart-2": "#446540",
+    "chart-3": "#71527D"
+  },
+  "metricsPx": {
+    "radius-control": 8,
+    "radius-card": 14,
+    "space-unit": 4,
+    "control-height": 36,
+    "focus-width": 2,
+    "icon-size": 20
+  }
+}

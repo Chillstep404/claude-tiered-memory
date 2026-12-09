@@ -1,0 +1,14 @@
+{
+  "name": "bixel-plugins",
+  "description": "BixelSmith's plugins",
+  "owner": {
+    "name": "BixelSmith"
+  },
+  "plugins": [
+    {
+      "name": "tiered-memory",
+      "source": "./plugins/tiered-memory",
+      "description": "Short, medium, long and grey-area memory for Claude, kept across sessions"
+    }
+  ]
+}

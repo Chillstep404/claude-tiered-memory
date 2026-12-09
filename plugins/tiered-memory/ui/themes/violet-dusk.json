@@ -1,0 +1,38 @@
+{
+  "name": "Violet Dusk",
+  "colorScheme": "dark",
+  "colors": {
+    "canvas": "#231D2A",
+    "surface": "#302639",
+    "raised": "#413247",
+    "text": "#FAEDF8",
+    "muted": "#D5BDD2",
+    "border": "#5C4660",
+    "control-border": "#AB88A7",
+    "accent": "#EBBFE7",
+    "on-accent": "#352039",
+    "hover": "#F7D2F1",
+    "pressed": "#FFE1F6",
+    "tint": "#422E49",
+    "selected": "#563D5F",
+    "focus": "#EBBFE7",
+    "danger": "#FFA9BD",
+    "on-danger": "#371623",
+    "danger-hover": "#FFBBD0",
+    "danger-pressed": "#FFCEE0",
+    "success": "#B5DBBA",
+    "disabled-fill": "#3A314B",
+    "disabled-text": "#BFB2CF",
+    "chart-1": "#EBBFE7",
+    "chart-2": "#B5DBBA",
+    "chart-3": "#F8BD9B"
+  },
+  "metricsPx": {
+    "radius-control": 8,
+    "radius-card": 14,
+    "space-unit": 4,
+    "control-height": 36,
+    "focus-width": 2,
+    "icon-size": 20
+  }
+}

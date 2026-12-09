@@ -1,0 +1,38 @@
+{
+  "name": "Light",
+  "colorScheme": "light",
+  "colors": {
+    "canvas": "#F9F1DF",
+    "surface": "#FFF9EE",
+    "raised": "#FFFCF6",
+    "text": "#322519",
+    "muted": "#6A5040",
+    "border": "#DDC7A8",
+    "control-border": "#957557",
+    "accent": "#A64522",
+    "on-accent": "#FFF8ED",
+    "hover": "#8D3619",
+    "pressed": "#712B15",
+    "tint": "#F6DEBF",
+    "selected": "#F1CDA6",
+    "focus": "#9A3D1D",
+    "danger": "#9B2E32",
+    "on-danger": "#FFFFFF",
+    "danger-hover": "#82262A",
+    "danger-pressed": "#6B2024",
+    "success": "#48674C",
+    "disabled-fill": "#EDE4D9",
+    "disabled-text": "#675F57",
+    "chart-1": "#A64522",
+    "chart-2": "#48674C",
+    "chart-3": "#6B4E82"
+  },
+  "metricsPx": {
+    "radius-control": 8,
+    "radius-card": 14,
+    "space-unit": 4,
+    "control-height": 36,
+    "focus-width": 2,
+    "icon-size": 20
+  }
+}

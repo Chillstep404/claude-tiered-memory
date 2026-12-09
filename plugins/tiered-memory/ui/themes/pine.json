@@ -1,0 +1,38 @@
+{
+  "name": "Pine",
+  "colorScheme": "dark",
+  "colors": {
+    "canvas": "#17261D",
+    "surface": "#1D3125",
+    "raised": "#2B422F",
+    "text": "#F4F4DD",
+    "muted": "#BDCCAC",
+    "border": "#49614A",
+    "control-border": "#8DA07B",
+    "accent": "#C5DDA0",
+    "on-accent": "#1B2A17",
+    "hover": "#D8EDB4",
+    "pressed": "#E8F7C9",
+    "tint": "#2B4231",
+    "selected": "#385340",
+    "focus": "#C5DDA0",
+    "danger": "#FFA9A2",
+    "on-danger": "#351815",
+    "danger-hover": "#FFBCB6",
+    "danger-pressed": "#FFD0C9",
+    "success": "#ADDAC0",
+    "disabled-fill": "#2E4035",
+    "disabled-text": "#B3C5B8",
+    "chart-1": "#C5DDA0",
+    "chart-2": "#F2CE91",
+    "chart-3": "#BECCF3"
+  },
+  "metricsPx": {
+    "radius-control": 8,
+    "radius-card": 14,
+    "space-unit": 4,
+    "control-height": 36,
+    "focus-width": 2,
+    "icon-size": 20
+  }
+}

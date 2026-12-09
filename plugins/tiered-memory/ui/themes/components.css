@@ -1,0 +1,71 @@
+.memory-button {
+  --bg: var(--memory-surface);
+  --fg: var(--memory-text);
+  --edge: var(--memory-control-border);
+  --hover: var(--memory-tint);
+  --press: var(--memory-selected);
+  min-height: var(--memory-control-height);
+  min-width: 64px;
+  padding: 6px 14px;
+  border: 1px solid var(--edge);
+  border-radius: var(--memory-radius-control);
+  background: var(--bg);
+  color: var(--fg);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.memory-button[data-variant="primary"] {
+  --bg: var(--memory-accent);
+  --fg: var(--memory-on-accent);
+  --edge: transparent;
+  --hover: var(--memory-hover);
+  --press: var(--memory-pressed);
+}
+.memory-button[data-variant="danger"] {
+  --bg: var(--memory-danger);
+  --fg: var(--memory-on-danger);
+  --edge: transparent;
+  --hover: var(--memory-danger-hover);
+  --press: var(--memory-danger-pressed);
+}
+.memory-button[data-variant="quiet"] { --bg: transparent; --edge: transparent; }
+.memory-button:is(:hover, [data-demo="hover"]):enabled { background: var(--hover); }
+.memory-button:is(:active, [data-demo="pressed"]):enabled { background: var(--press); }
+.memory-button:focus-visible, .memory-button[data-demo="focus"], .memory-tab:focus-visible {
+  outline: var(--memory-focus-width) solid var(--memory-focus);
+  outline-offset: 3px;
+}
+.memory-button:disabled {
+  color: var(--memory-disabled-text);
+  background: var(--memory-disabled-fill);
+  border-color: transparent;
+  cursor: default;
+}
+.memory-card {
+  background: var(--memory-surface);
+  color: var(--memory-text);
+  border: 1px solid var(--memory-border);
+  border-radius: var(--memory-radius-card);
+  padding: 18px;
+}
+.memory-card[data-variant="inset"] { background: var(--memory-canvas); }
+.memory-card[data-variant="selected"] {
+  background: var(--memory-selected);
+  border-color: var(--memory-focus);
+}
+.memory-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: var(--memory-control-height);
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: var(--memory-radius-control);
+  background: transparent;
+  color: var(--memory-text);
+  font: inherit;
+  white-space: nowrap;
+}
+.memory-tab:hover { background: var(--memory-tint); }
+.memory-tab[aria-pressed="true"] { background: var(--memory-selected); border-color: var(--memory-control-border); }

@@ -1,0 +1,38 @@
+{
+  "name": "Dark",
+  "colorScheme": "dark",
+  "colors": {
+    "canvas": "#211B19",
+    "surface": "#2A211E",
+    "raised": "#392923",
+    "text": "#FAEFE4",
+    "muted": "#CCB7A7",
+    "border": "#584037",
+    "control-border": "#AC8573",
+    "accent": "#FFAB87",
+    "on-accent": "#30160D",
+    "hover": "#FFC19F",
+    "pressed": "#FFD5BC",
+    "tint": "#402922",
+    "selected": "#59382B",
+    "focus": "#FFAB87",
+    "danger": "#FFA6A7",
+    "on-danger": "#351416",
+    "danger-hover": "#FFB9BA",
+    "danger-pressed": "#FFCDCE",
+    "success": "#AFCCA0",
+    "disabled-fill": "#3C3029",
+    "disabled-text": "#BAA89A",
+    "chart-1": "#FFAB87",
+    "chart-2": "#AFCCA0",
+    "chart-3": "#DBBBF0"
+  },
+  "metricsPx": {
+    "radius-control": 8,
+    "radius-card": 14,
+    "space-unit": 4,
+    "control-height": 36,
+    "focus-width": 2,
+    "icon-size": 20
+  }
+}

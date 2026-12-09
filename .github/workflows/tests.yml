@@ -1,0 +1,35 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest]
+        python: ["3.10", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Compile every script
+        run: python -m compileall -q plugins/tiered-memory/scripts
+      - name: Check JSON files
+        run: python -c "import json,glob; [json.load(open(f, encoding='utf-8')) for f in glob.glob('**/*.json', recursive=True) + glob.glob('.claude-plugin/*.json') + glob.glob('plugins/tiered-memory/.claude-plugin/*.json')]"
+      - name: Unit and integration tests
+        working-directory: tests
+        run: python -m unittest -v
+      - name: No memory data committed
+        shell: bash
+        run: |
+          bad=$(git ls-files | grep -Ei '(^|/)(memory|vectors|state|privacy|episodes|config)\.json$|\.log$|(^|/)backups?/|\.backup|memory-export-' || true)
+          if [ -n "$bad" ]; then echo "Memory data must not be committed:"; echo "$bad"; exit 1; fi

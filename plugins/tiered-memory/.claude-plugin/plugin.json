@@ -1,0 +1,21 @@
+{
+  "name": "tiered-memory",
+  "displayName": "Tiered Memory",
+  "version": "2.6.0",
+  "description": "Gives Claude short, medium, long and grey-area memory that lasts across sessions",
+  "author": {
+    "name": "BixelSmith"
+  },
+  "license": "MIT",
+  "keywords": [
+    "memory"
+  ],
+  "mcpServers": {
+    "tiered-memory": {
+      "command": "python",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/scripts/server.py"
+      ]
+    }
+  }
+}
